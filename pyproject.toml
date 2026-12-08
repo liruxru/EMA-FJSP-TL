@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ema1124"
+version = "1.0.0"
+description = "Multi-objective evolutionary algorithm for the energy-aware flexible job-shop scheduling problem with tool life"
+requires-python = ">=3.10"
+dependencies = ["pillow>=10.0"]
+
+[project.optional-dependencies]
+analysis = ["numpy>=1.26", "scipy>=1.11"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

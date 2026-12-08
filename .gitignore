@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+results/
+data/instances/
+src/ema1124/_kernel_lib.so
+.DS_Store
+.idea/
+.vscode/
